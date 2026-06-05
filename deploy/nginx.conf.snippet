@@ -1,0 +1,24 @@
+# --- cv.ybbr.cc : static SPA served from dist/ ---
+# In Forge: Sites > cv.ybbr.cc > Edit Files > Edit Nginx Configuration.
+# Set `root` to the built output and add the SPA fallback below.
+
+root /home/forge/cv.ybbr.cc/dist;
+
+index index.html;
+
+location / {
+    try_files $uri $uri/ /index.html;
+}
+
+# Long-cache hashed build assets
+location /assets/ {
+    try_files $uri =404;
+    access_log off;
+    expires 1y;
+    add_header Cache-Control "public, immutable";
+}
+
+# Don't cache the HTML shell so deploys take effect immediately
+location = /index.html {
+    add_header Cache-Control "no-cache";
+}

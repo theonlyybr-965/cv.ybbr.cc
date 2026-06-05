@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="0.5" stop-color="#ff3da6"/>
+      <stop offset="1" stop-color="#ffb84d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.1" r="0.9">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#2a2a3a" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0a0a0f"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.5"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- mark -->
+  <g transform="translate(80,80)">
+    <rect width="72" height="72" rx="18" fill="#12121b" stroke="url(#grad)" stroke-width="2.5"/>
+    <text x="36" y="48" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="30" font-weight="700" fill="url(#grad)">&lt;/&gt;</text>
+  </g>
+
+  <!-- name -->
+  <text x="80" y="330" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="92" font-weight="700" letter-spacing="-3" fill="#f4f3f8">Yousif Bo Redha</text>
+
+  <!-- headline -->
+  <text x="80" y="402" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="40" font-weight="600" letter-spacing="-1" fill="url(#grad)">Computer Engineer · Cybersecurity &amp; AI</text>
+
+  <!-- tagline -->
+  <text x="80" y="462" font-family="'Inter','Segoe UI',sans-serif" font-size="28" fill="#a6a3b8">Reads code deeply · builds fast with AI · security-first</text>
+
+  <!-- footer -->
+  <text x="80" y="565" font-family="'JetBrains Mono','Courier New',monospace" font-size="26" fill="#6f6c82">cv.ybbr.cc</text>
+
+  <!-- accent bar -->
+  <rect x="80" y="500" width="220" height="6" rx="3" fill="url(#grad)"/>
+</svg>
